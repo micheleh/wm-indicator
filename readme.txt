@@ -113,31 +113,6 @@ Shows earnings information in three formats:
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-[b]💼 USE CASES[/b]
-
-[b]FOR DAY TRADERS:[/b]
-[list]
-[*]Monitor ATR volatility to identify high-movement opportunities
-[*]Track earnings dates to avoid or capitalize on volatility
-[*]Quick reference for sector rotation strategies
-[/list]
-
-[b]FOR SWING TRADERS:[/b]
-[list]
-[*]Confirm you're trading the right sector exposure
-[*]Avoid earnings surprises with countdown feature
-[*]Evaluate valuation via P/E ratio
-[/list]
-
-[b]FOR POSITION TRADERS:[/b]
-[list]
-[*]Quick fundamental snapshot without leaving the chart
-[*]Market cap for portfolio weighting decisions
-[*]Sector diversification at a glance
-[/list]
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
 [b]⚙️ TECHNICAL DETAILS[/b]
 
 [b]SUPPORTED INSTRUMENTS:[/b]
